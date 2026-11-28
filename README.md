@@ -7,7 +7,7 @@
   </head>
   <body>
     <header>
-      <h1>Asha Rao</h1>
+      <h1>Vikas CS</h1>
       <p>Final-year BCA (AI/ML) · Bengaluru</p>
     </header>
     <main>
